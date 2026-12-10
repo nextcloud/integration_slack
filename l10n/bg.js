@@ -29,6 +29,7 @@ OC.L10N.register(
     "Connect" : "Свързване",
     "Do you want to go to your \"Connect accounts\" personal settings?" : "Искате ли да отидете в личните си настройки в \"Свързване на акаунти\"?",
     "Go to settings" : "Отидете в настройките",
+    "Upload files" : "Качване на файлове",
     "Public links" : "Публични връзки",
     "Internal links (Only works for users with access to the files)" : "Вътрешни връзки (Работи само за потребители с достъп до файловете)"
 },

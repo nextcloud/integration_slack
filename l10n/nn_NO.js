@@ -8,6 +8,7 @@ OC.L10N.register(
     "Set expiration date" : "Set utløpsdato",
     "Comment" : "Kommentér",
     "Cancel" : "Cancel",
-    "Connect" : "Kople til"
+    "Connect" : "Kople til",
+    "Upload files" : "Last opp filer"
 },
 "nplurals=2; plural=(n != 1);");
