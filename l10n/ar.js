@@ -46,6 +46,7 @@ OC.L10N.register(
     "Refresh channels" : "تحديث القنوات",
     "Choose a conversation" : "إختَر مُحادثةً",
     "Type" : "النوع",
+    "Public share permission" : "صلاحية المشاركة العامة",
     "Set expiration date" : "تعيين تاريخ إنتهاء الصلاحية",
     "Expires on" : "روابط عامة",
     "Set link password" : "تنتهي صلاحيته في",
