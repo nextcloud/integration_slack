@@ -3,7 +3,7 @@ OC.L10N.register(
     {
     "Could not encrypt client secret" : "رمز سرویس‌گیرنده مشتری قابل رمزگذاری نیست",
     "Invalid client secret" : "رمز سرویس‌گیرنده مشتری نامعتبر است",
-    "Error getting OAuth access token. " : "خطا در دریافت توکن دسترسی OAuth",
+    "Error getting OAuth access token. " : "خطا در دریافت توکن دسترسی OAuth ",
     "Error during OAuth exchanges" : "خطا در تبادلات OAuth",
     "Bad HTTP method" : "روش HTTP نامناسب",
     "Bad credentials" : "اطلاعات ورود نامعتبر",
