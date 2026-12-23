@@ -1,0 +1,8 @@
+{ "translations": {
+    "Edit" : "संपादित करें",
+    "Files" : "फ़ाइलें",
+    "Type" : "प्रकार",
+    "Cancel" : "Cancel",
+    "Confirm" : "पुष्टि करें"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}
