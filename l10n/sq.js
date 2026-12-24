@@ -8,6 +8,7 @@ OC.L10N.register(
     "Comment" : "Koment",
     "Cancel" : "Anuloje",
     "Confirm" : "Konfirmo",
-    "Connect" : "Lidhu"
+    "Connect" : "Lidhu",
+    "Upload files" : "Ngarko skedarë"
 },
 "nplurals=2; plural=(n != 1);");

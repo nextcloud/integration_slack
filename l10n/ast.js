@@ -9,6 +9,7 @@ OC.L10N.register(
     "Comment" : "Comentariu",
     "Cancel" : "Encaboxar",
     "Confirm" : "Confirmar",
-    "Connect" : "Coneutar"
+    "Connect" : "Coneutar",
+    "Upload files" : "Xubir ficheros"
 },
 "nplurals=2; plural=(n != 1);");

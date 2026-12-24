@@ -8,6 +8,7 @@ OC.L10N.register(
     "Comment" : "Kommentar",
     "Cancel" : "Cancel",
     "Confirm" : "Konfirméieren",
-    "Connect" : "Verbannen"
+    "Connect" : "Verbannen",
+    "Upload files" : "Fichieren eroplueden"
 },
 "nplurals=2; plural=(n != 1);");
