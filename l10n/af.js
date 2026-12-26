@@ -6,6 +6,7 @@ OC.L10N.register(
     "Comment" : "Kommentaar",
     "Cancel" : "Cancel",
     "Confirm" : "Bevestig",
-    "Connect" : "Verbind"
+    "Connect" : "Verbind",
+    "Upload files" : "Laai lêers op"
 },
 "nplurals=2; plural=(n != 1);");

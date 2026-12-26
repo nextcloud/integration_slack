@@ -7,6 +7,7 @@ OC.L10N.register(
     "Comment" : "Commentario",
     "Cancel" : "Cancel",
     "Confirm" : "Confirmar",
-    "Connect" : "Connecter se"
+    "Connect" : "Connecter se",
+    "Upload files" : "Incarga files"
 },
 "nplurals=2; plural=(n != 1);");
