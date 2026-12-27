@@ -4,6 +4,8 @@ OC.L10N.register(
     "password" : "รหัสผ่าน",
     "View only" : "ดูเท่านั้น",
     "Edit" : "แก้ไข",
+    "Files" : "ไฟล์",
+    "Conversation" : "การสนทนา",
     "Type" : "ประเภท",
     "Set expiration date" : "กำหนดวันหมดอายุ",
     "Comment" : "ความคิดเห็น",

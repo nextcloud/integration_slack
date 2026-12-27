@@ -35,7 +35,7 @@
     "Add file action to send files to Slack" : "Afegeix una acció de fitxer per a enviar fitxers a Slack",
     "password" : "contrasenya",
     "Message to send with the files" : "Missatge per enviar amb els fitxers",
-    "View only" : "Només visualitació",
+    "View only" : "Només visualització",
     "Edit" : "Edita",
     "Failed to load Slack channels" : "No s'han pogut carregar els canals de Slack",
     "Files" : "Fitxers",
