@@ -6,7 +6,7 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "เกิดข้อผิดพลาดในการรับโทเค็นการเข้าถึง OAuth ",
     "Error during OAuth exchanges" : "เกิดข้อผิดพลาดระหว่างการแลกเปลี่ยนข้อมูล OAuth",
     "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
-    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลประจำตัวไม่ถูกต้อง",
     "OAuth access token refused" : "โทเค็นการเข้าถึง OAuth ถูกปฏิเสธ",
     "Connected accounts" : "บัญชีที่เชื่อมต่อ",
     "Slack Integration" : "การผสานรวม Slack",
